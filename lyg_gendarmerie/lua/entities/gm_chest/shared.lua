@@ -1,0 +1,14 @@
+--[[
+	secretservice.club - LDu
+	Hippity Hoppity Your Files Are My Property
+	name: @addons/lyg_gendarmerie/lua/entities/gm_chest/shared.lua
+	trace: addons/lyg_gendarmerie/lua/entities/gm_chest/cl_init.lua:1: in main chunk
+]]
+
+ENT.Type = "anim"
+ENT.Base = "base_anim"
+ENT.PrintName = "Coffre des finances"
+ENT.Author = "Evan Pole"
+ENT.Category = "[LYG] GM"
+ENT.Spawnable = true
+ENT.AdminSpawnable = true

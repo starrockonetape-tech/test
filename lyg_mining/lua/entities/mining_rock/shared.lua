@@ -1,0 +1,14 @@
+--[[
+	secretservice.club - LDu
+	Hippity Hoppity Your Files Are My Property
+	name: @addons/lyg_mining/lua/entities/mining_rock/shared.lua
+	trace: addons/lyg_mining/lua/entities/mining_rock/cl_init.lua:1: in main chunk
+]]
+
+ENT.Type = "anim"
+ENT.Base = "base_gmodentity"
+ENT.Category = "[EP] Mining"
+ENT.PrintName = "Rock"
+ENT.Author = "Evan Pole"
+ENT.Spawnable = true
+

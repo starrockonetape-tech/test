@@ -1,0 +1,17 @@
+--[[
+	secretservice.club - LDu
+	Hippity Hoppity Your Files Are My Property
+	name: @addons/ws_cw/lua/weapons/cw_ak74/sh_sounds.lua
+	trace: addons/ws_cw/lua/weapons/cw_ak74/shared.lua:3: in main chunk
+]]
+
+CustomizableWeaponry:addFireSound("CW_AK74_FIRE", "weapons/cw_ak74/fire.wav", 1, 120, CHAN_WEAPON)
+CustomizableWeaponry:addFireSound("CW_AK74_FIRE_SUPPRESSED", "weapons/cw_ak74/fire_suppressed.wav", 1, 100, CHAN_WEAPON)
+
+CustomizableWeaponry:addFireSound("CW_AK74_RPK_FIRE", "weapons/cw_ak74/rpk_fire.wav", 1, 122, CHAN_WEAPON)
+CustomizableWeaponry:addFireSound("CW_AK74_RPK_FIRE_SUPPRESSED", "weapons/cw_ak74/rpk_fire_suppressed.wav", 1, 105, CHAN_WEAPON)
+
+CustomizableWeaponry:addReloadSound("CW_AK74_MAGOUT", "weapons/cw_ak74/magout.wav")
+CustomizableWeaponry:addReloadSound("CW_AK74_MAGIN", "weapons/cw_ak74/magin.wav")
+CustomizableWeaponry:addReloadSound("CW_AK74_CLOTH", "weapons/cw_ak74/foley1.wav")
+CustomizableWeaponry:addReloadSound("CW_AK74_BOLTPULL", "weapons/cw_ak74/boltpull.wav")
